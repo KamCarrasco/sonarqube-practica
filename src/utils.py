@@ -124,3 +124,9 @@ def calculate_deadline_status(due_date: Optional[datetime]) -> str:
     if days < DEADLINE_THIS_WEEK_DAYS:
         return "esta semana"
     return "sin prisa"
+
+def new_feature_with_bug():
+    x = 1
+    y = 2
+    unused = "this is unused"  # Bug intencional
+    return x + y
